@@ -1,20 +1,15 @@
 {
   "piOnline": true,
   "hostname": "polaris",
-  "lastUpdated": "2026-12-13T05:30:01-08:00",
-  "cpuTempC": 40.8,
-  "load1": 0.04,
-  "load5": 0.05,
+  "lastUpdated": "2026-12-13T05:45:01-08:00",
+  "cpuTempC": 41.4,
+  "load1": 0.02,
+  "load5": 0.03,
   "load15": 0.0,
-  "cpuPercent": 1.0,
+  "cpuPercent": 0.6,
   "diskRoot": "17G/115G (16%)",
-  "memory": "716Mi/15Gi",
+  "memory": "714Mi/15Gi",
   "history": [
-    {
-      "t": "2026-12-12T05:45:01-08:00",
-      "cpuTempC": 40.8,
-      "load1": 0.15
-    },
     {
       "t": "2026-12-12T06:00:01-08:00",
       "cpuTempC": 40.2,
@@ -489,6 +484,11 @@
       "t": "2026-12-13T05:30:01-08:00",
       "cpuTempC": 40.8,
       "load1": 0.04
+    },
+    {
+      "t": "2026-12-13T05:45:01-08:00",
+      "cpuTempC": 41.4,
+      "load1": 0.02
     }
   ]
 }
